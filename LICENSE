@@ -1,0 +1,24 @@
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+"Anatomy of an Autonomous Intrusion: What 6.55 million rows of real telemetry
+reveal about detecting agentic offensive frameworks" by Debarshi Ghosh (2026)
+is licensed under the Creative Commons Attribution-NonCommercial 4.0
+International License.
+
+You are free to:
+  Share: copy and redistribute the material in any medium or format
+  Adapt: remix, transform, and build upon the material
+
+Under the following terms:
+  Attribution: You must give appropriate credit to Debarshi Ghosh, provide a
+    link to the license, and indicate if changes were made.
+  NonCommercial: You may not use the material for commercial purposes.
+  No additional restrictions: You may not apply legal terms or technological
+    measures that legally restrict others from doing anything the license permits.
+
+Full license text: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+The underlying telemetry comes from AIR-DS-2026-001
+(r3nzsec/air-ds-2026-001-artex-mizan-chain, v1.0.0) by Renzon Cruz, also
+licensed under CC BY-NC 4.0:
+https://huggingface.co/datasets/r3nzsec/air-ds-2026-001-artex-mizan-chain
